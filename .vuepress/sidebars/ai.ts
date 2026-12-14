@@ -338,6 +338,13 @@ export default [
         ]
       }
     ]
+  },
+  {
+    "title": "API 接入实战",
+    "collapsable": true,
+    "children": [
+      "API 接入实战/给 Claude Code 和 Codex 接第三方 API：怎么选、怎么接、避坑"
+    ]
   }
 ]
   
