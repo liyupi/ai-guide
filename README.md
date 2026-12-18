@@ -150,10 +150,10 @@ ai-guide/
 │   ├── 00 Vibe Coding 简介
 │   ├── 01 快速上手 Vibe Coding
 │   ├── 02 AI 编程学习路线
-│   ├── 10 编程工具/               # Cursor、Codex、Claude Code 等工具专题
+│   ├── 10 编程工具/               # Cursor(Grok Build)、Codex、Claude Code、Antigravity、WorkBuddy 等专题教程
 │   ├── 15 模型动态/               # AI 模型发布测评
 │   ├── 20 项目实战/               # 从 0 到 1 做出产品
-│   ├── 30 经验技巧/               # 效率提升、Harness、Loop、大厂官方经验等
+│   ├── 30 经验技巧/               # 效率提升、节省费用、驾驭 AI、牛人和大厂经验等
 │   ├── 40 编程学习/               # 进阶编程知识
 │   ├── 50 产品变现/               # 盈利模式、SEO/GEO、出海工作流、AI 内容创作和出海案例
 │   ├── 60 Vibe Coding 资源大全

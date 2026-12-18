@@ -120,8 +120,10 @@ AI 高速发展，几乎每天都有 “炸裂” 的消息。
 
 此外，再推荐两个我自己用 Vibe Coding 做出来的实用工具站点，都支持 Skill 和 MCP 直接接入主流 AI 编程工具：
 
-- [VibeFather](https://vibefather.ai)（[开源模板库](https://github.com/liyupi/awesome-vibe-coding-websites)）：专为 Vibe Coding 打造的 AI 网站模板库，收录了 500 多个由不同模型从零生成的网站案例，每个模板都附带在线 Demo、完整提示词和设计风格文档，既能一键照着做同款，也能横向对比不同模型的前端实力。
+- [VibeFather](https://vibefather.ai/zh)（[开源模板库](https://github.com/liyupi/awesome-vibe-coding-websites)）：专为 Vibe Coding 打造的 AI 网站模板库，目前收录了 700 多套原创模板和 1,600 多个真实网站案例，每个模板都附带在线 Demo、完整提示词和设计风格文档，既能一键照着做同款，也能横向对比不同模型的前端实力。站里还免费整理了 [AI 选型榜](https://vibefather.ai/zh/picks)、[免费 AI 额度汇总](https://vibefather.ai/zh/free-ai) 和免登录就能玩的 [Vibe Learning 互动知识库](https://vibefather.ai/zh/learn)，平时学 AI 编程都可以顺手用上。
 - [memecub](https://memecub.com)（[开源接入工具](https://github.com/liyupi/memecub)）：面向人和 AI 的中英文表情包搜索引擎，支持按情绪找图和文章 AI 自动配图，写文档、做自媒体内容时非常顺手。
+
+![VibeFather 网站模板库](https://pic.yupi.icu/1/vibefather-free-ai-01-vibefather-home-light-113c1329.png)
 
 
 

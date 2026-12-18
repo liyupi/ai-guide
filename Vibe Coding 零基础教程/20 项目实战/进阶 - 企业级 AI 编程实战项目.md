@@ -221,6 +221,31 @@
 
 
 
+### AI 小红书爆文创作工具
+
+基于 TypeScript 全栈（NestJS + Prisma + React + MCP）开发的 AI 小红书爆文创作工具。导入一篇 Markdown 长文后，AI 自动按章节生成结构化卡片初稿并做代码清洗和章节对账，编辑台在浏览器内按真实样式测高分页、输出排版体检报告，再由修版 Agent 多轮提交增量补丁直到排版达标，最后一键导出可直接发布的 3:4 高清 PNG 图片卡片，并开放 MCP 服务供 Codex、Claude、Cursor 等外部 AI 工具调用。
+
+适合人群：想学 TypeScript 全栈 AI 应用开发、掌握测高驱动的修版 Agent 与 MCP 服务落地、打造有工程深度的简历或毕设项目的同学。
+
+[👉🏻 点击开始学习](https://www.codefather.cn/course/2128800099994701826)
+
+技术亮点：
+
+- TypeScript pnpm monorepo（编辑台、后端、MCP 共用内容模型与规则）
+- NestJS 11 + Prisma 6 + PostgreSQL 16 + JWT 认证
+- AI 结构化输出（JSON mode）+ 初稿代码清洗与章节对账补写
+- 浏览器屏幕外真实测高组件 + 贪心装箱分页 + 排版体检
+- 测高驱动的修版 Agent（增量补丁 + layoutScore 打分回退）
+- stdio MCP 服务（8 个工具 + 浏览器测高桥，开放给外部 AI 工具）
+- CSS 变量五套主题 + 原地编辑 + Gemini AI 封面生图
+- modern-screenshot + JSZip 浏览器内高清导出 + Docker 部署
+
+
+
+![AI 小红书爆文创作工具项目](https://pic.yupi.icu/1/558d1c91-1561-464a-8a95-787a67ace7a9.png)
+
+
+
 ### 智能协同云图库
 
 基于 Vue 3 + Spring Boot + COS + WebSocket 的企业级智能协同云图库平台。涉及文件存管、内容检索、权限控制、实时协同等企业主流业务场景，技术栈包括 MySQL 分库分表、Redis + Caffeine 多级缓存、COS 对象存储、Sa-Token 权限控制、DDD 领域驱动设计、WebSocket 实时通讯、AI 绘图大模型等。

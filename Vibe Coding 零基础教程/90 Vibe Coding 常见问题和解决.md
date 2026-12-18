@@ -63,7 +63,7 @@
 
 ### 什么是上下文窗口？
 
-回答：上下文窗口是指 AI 模型一次能 “记住” 的内容量，一般用 Token 来衡量。上下文窗口越大，AI 能处理的代码量就越多，能记住的对话历史就越长。如今主流第一梯队模型基本都已经标配了 1M Token（约 75 万中文字）的超大窗口，比如 Claude 5.5 / Fable 5.2、Gemini 4 全系、DeepSeek V4.1 Flash、Qwen4-Max、Kimi K3.1 Pro 都支持 1M Token，GPT-6.2 系列更是有 105 万。不过要注意，窗口大不等于可以随便塞，部分模型超过一定输入量之后单价会跳档变贵，而且上下文太长也容易导致注意力分散。
+回答：上下文窗口是指 AI 模型一次能 “记住” 的内容量，一般用 Token 来衡量。上下文窗口越大，AI 能处理的代码量就越多，能记住的对话历史就越长。如今主流第一梯队模型基本都已经标配了 1M Token（约 75 万中文字）的超大窗口，比如 Claude 5.5 / Fable 5.2、Gemini 4 全系、DeepSeek V4.1 Flash、MiniMax M4、Qwen4-Max、Kimi K3.1 Pro 都支持 1M Token，GPT-6.3 Astra / 6.2 Sol 更是有 105 万。不过要注意，窗口大不等于可以随便塞，部分模型超过一定输入量之后单价会跳档变贵，而且上下文太长也容易导致注意力分散。
 
 
 
@@ -73,18 +73,16 @@
 
 ### Cursor 和 Windsurf 哪个更好？
 
-回答：两个都很好，各有特点。Cursor 生态更成熟，社区更大，插件更多，文档更完善。Windsurf 有一些创新功能比如 Cascade 模式，界面也更现代。
+回答：现在两个工具都有了变化，Cursor 已经并入 Grok 生态更名为 Grok Build，Windsurf 也已经并入了 Devin Desktop。相比之下，Cursor（Grok Build）生态还是最成熟的，社区大、插件多、教程也全，不过价格门槛比以前更高了。
 
-如果你是新手，建议从 Cursor 开始，因为遇到问题更容易找到解决方案。如果你喜欢尝鲜，可以试试 Windsurf。当然最好的办法是 “我全都要”，两个都试试，看哪个更适合你的工作方式。
+如果你预算有限，或者想试试更新的多智能体体验，也可以看看 Google 的 Antigravity，以及国内直连就能用的 WorkBuddy、Qoder、ZCode 和开源的 DeepSeek Harness。最好都装上试试，看哪个最顺手。
 
 
 
 
 ### 免费版够用吗？
 
-回答：对于学习和小项目，免费版够用。Cursor 免费版每月有一些特定模型的额度。但如果是日常工作或大项目，建议用付费版。付费版的额度更多，模型更强，体验更好，本质是拿金钱换时间。
-
-可以先用免费版试试，觉得好用再升级。学生党可以充分利用各种免费资源，完全够学习使用了。
+回答：对于学习和小项目，免费版够用。除了各大编辑器的免费体验额度外，国内外很多官方平台也有免费额度和学生优惠，想省钱的话可以去我整理的 [VibeFather 免费 AI 额度汇总](https://vibefather.ai/zh/free-ai) 查一下最新渠道。但如果是日常工作或大项目，还是建议用付费版，额度更多、模型更强，本质是拿金钱换时间。
 
 
 
@@ -93,13 +91,13 @@
 
 回答：根据任务复杂度和预算选择。
 
-- 对于简单任务，比如只是开发个单页面应用或者演示网站，用便宜的模型（DeepSeek V4.1 Flash、GLM-5.3-Flash、Gemini 4 Hydrogen）
-- 对于复杂任务，比如开发包含完整前后端的全栈项目或系统，用强大的模型（Claude Opus 5.5、Claude Fable 5.2、GPT-6.2 Sol / Astra）
-- 如果做前端 UI，Claude 顶级模型（Opus 5.5 / Fable 5.2）表现最好，国产模型中需求写细时 GLM-5.4 和 Kimi K3.1 Pro 也很稳
-- 如果预算有限，国产模型（DeepSeek、通义千问 Qwen4-Max、智谱 GLM）性价比很高
-- 如果希望 AI 写完前端能自己截图验收，选原生多模态的模型，别选纯文本模型
+- 对于简单任务或入门练手：用便宜或免费的模型（DeepSeek V4.1 Flash 1214、MiniMax M4、GLM-5.3-Flash、WorkBuddy `Hy4 flash`、Gemini 4 Hydrogen）
+- 对于常规全栈和日常主力开发：Gemini 4 Neon、Claude Opus 5.5 / Sonnet 5.5、GPT-6.3 Astra / 6.2 Sol、MiniMax M4
+- 如果做前端 UI、3D 渲染或音视频分析：Claude Opus 5.5 / Fable 5.2 和 Gemini 4 Neon 审美稳，GPT-6.3 Astra 擅长代码渲染 3D / 视频与音视频理解；国产模型中 GLM-5.4、Kimi K3.1 Pro 和 MiniMax M4 同样很能打
+- 如果预算有限：国产第一梯队（DeepSeek V4.1 Flash 1214、MiniMax M4、通义千问 Qwen4-Max、智谱 GLM-5.4）性价比极高
+- 如果希望 AI 写完前端能自己截图验收：选原生多模态模型，别选纯文本模型
 
-如果不确定用什么模型，可以用 Auto 模式让工具自动选择，或者先用便宜的模型试试，不行再换更强的模型。
+如果不确定不同场景下大家都在用什么，可以直接用工具的 Auto 模式，或者逛逛 [VibeFather AI 选型榜](https://vibefather.ai/zh/picks) 参考真实用户的分场景投票。
 
 
 

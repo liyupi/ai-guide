@@ -22,7 +22,7 @@
 
 DeepSeek 的 Flash 模型主打性价比，写这篇文章时 V4-Flash 输入 1 元 / 百万 token、输出 2 元 / 百万 token，大概只有 V4-Pro 十分之一的价格。
 
-> 注：DeepSeek 现在的 Flash 模型已经升级为 V4.1 Flash（模型名 `deepseek-flash`），改成了峰谷计价：空闲时段输入 1 元、输出 4 元，高峰时段翻倍（每百万 token，缓存未命中），大约是 V4-Pro 的三分之一到四分之一。最新价格以 DeepSeek 官方价格页为准。
+> 注：DeepSeek 现在的 Flash 模型已升级为 V4.1 Flash（模型名 `deepseek-flash`），支持并行工具调用和自动电脑操作，且价格不变，采用峰谷计价：空闲时段输入 1 元、输出 4 元，高峰时段翻倍（每百万 token，缓存未命中，缓存读低至 0.02 元）。最新价格以 DeepSeek 官方价格页为准。
 
 ![](https://pic.yupi.icu/1/image-20260803152949072.png)
 

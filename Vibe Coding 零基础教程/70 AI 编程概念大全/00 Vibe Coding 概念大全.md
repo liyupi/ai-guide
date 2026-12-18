@@ -10,6 +10,10 @@
 
 这篇文章就是你的 **AI 编程术语词典**，我会用最通俗易懂的语言，把 Vibe Coding 中最常见、最重要的概念讲清楚。墙裂建议收藏，遇到不懂的词就来查一查。
 
+如果觉得纯文字概念看久了有点抽象，也可以搭配我做的免费互动知识库 [Vibe Learning](https://vibefather.ai/zh/learn)。免登录打开即用，梳理了 8 大分类 70+ 核心词条和 12 步新手入门路线，还给每个概念配了能在浏览器里边玩边验证的互动工坊：
+
+![Vibe Learning 免费互动知识库](https://pic.yupi.icu/1/vibefather-learn-01-learn-home-light-4be8337e.png)
+
 
 
 ## AI 基础概念
@@ -66,7 +70,7 @@ AI 服务在计费时，一般会分别计算输入和输出的 Token。
 - 输入 Token：你发给 AI 的内容，比如提示词、代码、文件等
 - 输出 Token：AI 返回给你的内容，比如回答、生成的代码、工具调用指令等
 
-一般来说，输出 Token 比输入 Token 更贵。以 Claude Sonnet 4 为例，输入价格是 3 美元/百万 Token，输出价格是 15 美元/百万 Token，贵了 5 倍。这是因为生成内容比理解内容更消耗算力。
+一般来说，输出 Token 比输入 Token 更贵。以 Claude Sonnet 5.5 为例，输入价格是 2 美元 / 百万 Token，输出价格是 10 美元 / 百万 Token，贵了 5 倍。这是因为生成内容比理解内容更消耗算力。
 
 最简单的一个省 Token 小技巧是：**用心编写简洁清晰的提示词**，让 AI 一次就能理解你的需求，减少反复对话。更多省 Token 技巧可以看看鱼皮分享过的视频：[AI 编程省钱技巧](https://www.bilibili.com/video/BV1pAy5BXE5z)
 
@@ -97,12 +101,14 @@ Token 缓存是一个能帮你省大钱的机制。简单来说，大模型在�
 
 目前主流大模型中，明确公开参数量的有：
 
-- DeepSeek V4.1 Flash：5520 亿参数（采用全新模型结构的 MoE 混合专家架构，原生多模态）
-- GLM-5.4：约 7500 亿参数（智谱最新旗舰模型，首创 Loop Transformer 循环架构并支持视觉理解）
-- GLM-5.3-Flash：3200 亿参数（激活仅 180 亿，智谱开源原生多模态高性价比模型）
-- Qwen4-Max：2.4 万亿参数（通义千问最新旗舰模型，MoE 架构，单次激活 710 亿 ~ 950 亿，全模态）
-- Kimi K3.1 Pro：2.8 万亿参数（月之暗面最新旗舰模型，MoE 架构，激活 1040 亿）
-- Llama 4 Scout：1090 亿参数（Meta 开源模型，激活 170 亿）
+- DeepSeek V4.1 Flash（最新 1214 版）：5,520 亿参数（MoE 混合专家架构，原生多模态 + 自动电脑操作）
+- MiniMax M4：2.74 万亿参数（原生多模态稀疏 MoE，激活仅 660 亿，主打高性价比与长程编程）
+- GLM-5.4：约 7,500 亿参数（智谱旗舰模型，首创 Loop Transformer 循环架构并支持视觉理解）
+- GLM-5.3-Flash：3,200 亿参数（激活仅 180 亿，智谱开源原生多模态高性价比模型）
+- Qwen4-Max：2.4 万亿参数（通义千问旗舰模型，MoE 架构，单次激活 710 亿 ~ 950 亿，全模态）
+- Kimi K3.1 Pro：2.8 万亿参数（月之暗面旗舰模型，MoE 架构，激活 1,040 亿）
+- 混元 Hy4：约 7,700 亿参数（腾讯旗舰 Agent MoE 模型）
+- Llama 4 Scout：1,090 亿参数（Meta 开源模型，激活 170 亿）
 
 这里正好能看出一个有意思的趋势：**参数量和能力已经不是简单的正相关了**。DeepSeek V4.1 Flash 只有 5520 亿参数，却在各项指标上全面超越了 1.6 万亿参数的 V4 Pro；GLM-5.4 通过 Loop Transformer 让中间层循环计算两遍，在不增加参数量的情况下进一步拉高了推理上限。模型结构的创新，比单纯堆参数更有效。
 
@@ -162,9 +168,9 @@ Token 缓存是一个能帮你省大钱的机制。简单来说，大模型在�
 
 - GPT-4o：128K Token（约 10 万中文字），属于早期模型
 - Claude 5.5 系列 & Fable 5.2：1M Token（约 75 万中文字）
-- GPT-6.2 系列：约 1.05M Token
-- Gemini 4 系列（Carbon / Neon / Argon / Hydrogen）：1M Token，且支持同时处理文字、图片、音频、视频
-- DeepSeek V4.1 Flash / Qwen4-Max / Kimi K3.1 Pro：均为 1M Token（其中 Qwen4-Max 无长上下文阶梯加价）
+- GPT-6.3 Astra / GPT-6.2 Sol：约 1.05M Token（GPT-6.3 Astra 原生支持音视频输入）
+- Gemini 4 系列（Carbon / Neon / Hydrogen）：1M Token，且支持同时处理文字、图片、音频、视频
+- DeepSeek V4.1 Flash / MiniMax M4 / Qwen4-Max / Kimi K3.1 Pro：均为 1M Token（其中 Qwen4-Max 无长上下文阶梯加价）
 
 上下文窗口越大，AI 能处理的代码量就越多，能记住的对话历史就越长。如果你的项目代码很多，或者你不确定 AI 能否在一次对话中完成任务，选择上下文窗口大的模型会更合适。
 

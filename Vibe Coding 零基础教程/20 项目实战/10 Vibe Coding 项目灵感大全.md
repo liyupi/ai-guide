@@ -3,7 +3,11 @@
 
 你好，我是鱼皮。
 
-这篇文章，我会为你提供 100 个适合 Vibe Coding 的项目创意，涵盖个人工具、工作效率、娱乐创意、学习教育、社交互动等多个领域，你可以根据自己的兴趣和水平选择。如果你想直接看 500 多个 AI 从零做出来的真实网站成品和完整提示词找灵感，也可以顺手逛逛我做的 [VibeFather](https://vibefather.ai)。
+这篇文章，我会为你提供 100 个适合 Vibe Coding 的项目创意，涵盖个人工具、工作效率、娱乐创意、学习教育、社交互动等多个领域，你可以根据自己的兴趣和水平选择。
+
+如果你想直接看 700 多套原创模板、1,600 多个 AI 从零做出来的真实网站成品和完整提示词找灵感，也可以顺手逛逛我做的 [VibeFather](https://vibefather.ai/zh)。
+
+![VibeFather 网站模板库](https://pic.yupi.icu/1/vibefather-learn-12a-vibefather-dark-cool-39d08cf0.png)
 
 
 

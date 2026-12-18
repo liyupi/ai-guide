@@ -144,17 +144,9 @@ AI 会自己去看那个网站，然后学着做。
 
 4）此外，还可以直接套用现成的网站模板或者 GitHub 上的开源项目。
 
-推荐几个不错的网站模板资源：
+这里直接推荐我做的免费开源 AI 网站模板库 [VibeFather](https://vibefather.ai/zh)（[开源仓库](https://github.com/liyupi/awesome-vibe-coding-websites)），里面收录了 700 多套原创模板和 1,600 多个真实网站，各行各业的官网、作品集、网页 PPT、交互科普、3D 场景都有。每个模板都配了在线 Demo、完整提示词和设计风格文档，你选一个喜欢的，把提示词或者设计文档丢给 AI 改改内容就行，样式基本能准确还原。
 
-- [VibeFather](https://vibefather.ai)（[开源提示词库](https://github.com/liyupi/awesome-vibe-coding-websites)）：鱼皮专门为 Vibe Coding 打造的 AI 网站模板库，收录了 500 多个 AI 从零生成的真实网站，涵盖各行业官网、网页版 PPT、互动科普和 3D 小游戏，每个模板都附带完整提示词、设计规范文档和在线 Demo，可以直接复制设计规范给 AI 改界面风格，或者下载源码二次开发
-- [HTML5 UP](https://html5up.net/)：免费的响应式网站合集，极简风格
-- [WordPress 官方主题库](https://cn.wordpress.org/themes/)：1 万多个免费主题，啥类型都有
-- [Start Bootstrap](https://startbootstrap.com/)：Bootstrap 生态的免费网站模板库
-- [Colorlib](https://colorlib.com/wp/free-wordpress-themes/)：提供不少免费的网站模板，设计精美
-
-这些网站模板都有源代码，你选个不错的下载下来，把代码丢给 AI 让它去改改内容就好了，样式基本准确还原。
-
-![](https://pic.yupi.icu/1/1769601317176-fc548cbf-fecb-4ae7-aa9e-6f573a20d59a.png)
+![VibeFather 网站模板库](https://pic.yupi.icu/1/vibefather-free-ai-01-vibefather-home-light-113c1329.png)
 
 
 
@@ -400,7 +392,7 @@ AI 会把视觉参数（颜色、间距、字体）和文本的情感特征（�
 - 插画：使用 unDraw（https://undraw.co）
 ```
 
-保存这个文件为 `AGENTS.md`，放在项目根目录，以后每次跟 AI 对话，它都会自动读取这个文件，按照你的要求来工作。
+保存这个文件为 `AGENTS.md`（或专门拆一份 `DESIGN.md` 视觉规范），放在项目根目录，以后每次跟 AI 对话，它都会自动读取，第一轮就交出更稳定的视觉效果：
 
 ![](https://pic.yupi.icu/1/1769601809476-e38cc355-3b1d-4b5c-af19-733829e0628c.png)
 
@@ -518,7 +510,13 @@ uipro init --ai cursor
 
 AI 不需要把所有规则都背下来，而是用到哪个查哪个，这就是 Agent Skills 的精髓。
 
-另外，如果你想让 AI 在动手写页面前直接搜索成熟的高颜值网站模板，也可以装上我开源的 **VibeFather Skill**（执行 `npx skills add liyupi/awesome-vibe-coding-websites`），这样 AI 会自动从 [VibeFather](https://vibefather.ai) 的 500 多个真实案例里挑选合适的模板、读取对应的设计文档并照着生成同款网站，既省 tokens 又能稳定摆脱 AI 味儿。
+另外，如果你想让 AI 在动手写页面前自己去挑现成的模板，也可以装上我开源的 VibeFather Skill，在终端执行：
+
+```bash
+npx skills add https://vibefather.ai
+```
+
+装好之后，跟 AI 说你想做什么类型的网站，它就会自动去 [VibeFather](https://vibefather.ai/zh) 搜匹配的模板、读对应的提示词和 `DESIGN.md` 设计文档，照着给你做出同款页面，省 tokens 也不容易长出 AI 味儿。
 
 
 

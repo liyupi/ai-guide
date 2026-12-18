@@ -28,9 +28,9 @@
 
 不是所有任务都需要用最强最贵的模型。
 
-- 简单任务：比如代码格式化、写注释、简单重构，用 DeepSeek V4.1 Flash、GLM-5.3-Flash 或 Gemini 4 Hydrogen 这样便宜快速的模型就够了
-- 中等任务：比如实现常规功能、代码审查、开发小网站，用 GPT-6.2 Sol 或 Claude Sonnet 5.5
-- 复杂任务：比如架构设计、复杂算法、疑难 bug、开发大项目，才需要用 Claude Opus 5.5、Fable 5.2 或 GPT-6.2 Astra 这样的顶级模型，或者开启深度思考
+- 简单任务：比如代码格式化、写注释、简单重构，用 DeepSeek V4.1 Flash、GLM-5.3-Flash、Gemini 4 Hydrogen 或 MiniMax M4 这样便宜快速的模型就够了
+- 中等任务：比如实现常规功能、代码审查、开发小网站，用 GPT-6.2 Sol、Claude Sonnet 5.5 或 Gemini 4 Neon
+- 复杂任务：比如架构设计、复杂算法、疑难 bug、3D 渲染或开发大项目，才需要用 Claude Opus 5.5、Fable 5.2 或 GPT-6.3 Astra 这样的顶级模型，或者开启深度思考
 
 合理选择模型，既能提升速度，又能节省成本。就像你不会让公司 CTO 去打印文件一样，要让合适的模型做合适的事。
 
@@ -232,7 +232,7 @@ Claude 会自动拆分成 5 ~ 30 个独立任务，每个在自己的工作树�
 
 ![](https://pic.yupi.icu/1/image-20260519183357190.png)
 
-除了 Claude Code，Cursor 和 Codex 也支持类似的并行 Agent 能力。比如 Cursor 可以用 `/worktree` 让 Agent 在隔离分支中工作，`/best-of-n` 用不同模型各做一遍同一个任务来对比效果；Codex 则通过「工作树」模式让多个 Agent 互不干扰地并行开发。
+除了 Claude Code，Cursor（现 Grok Build）、Codex 和 Google Antigravity 也都支持类似的多智能体并行能力。比如 Cursor 可以用 `/worktree` 让 Agent 在隔离分支中工作、`/best-of-n` 多模型赛马；Codex 支持工作树并行；Antigravity 则直接把 `/swarm` 蜂群协作开放给了免费版，可以一键派多个不同角色的智能体协同开发并验收。
 
 ![](https://pic.yupi.icu/1/1779334724648-9782f94d-4251-4c76-929d-f790a527bc1f.png)
 
