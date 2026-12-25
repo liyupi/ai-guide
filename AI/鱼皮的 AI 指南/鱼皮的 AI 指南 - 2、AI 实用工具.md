@@ -78,5 +78,14 @@
 
 ------
 
+#### 开源自托管大模型网关 - 9RouterX
+
+- 官网：[https://9routerx.yanstd.dev](https://9routerx.yanstd.dev)
+- 开源仓库：[https://github.com/yanstd888/9routerx](https://github.com/yanstd888/9routerx)
+- 简介：基于 Go 编写的单文件自托管大模型网关与省 Token 代理（MIT 协议），自带嵌入式 Web 控制台，支持 OpenAI / Anthropic / Gemini 协议互转与多上游自动故障切换，内置 416 个提供商配置与 248 个免费模型索引，开箱适配 Claude Code、Cursor、Cline、Codex 等 AI 编程客户端。
+- 计费：完全免费开源（MIT License），可本地或服务器单文件自托管。
+
+------
+
 OK，常用 AI 工具分享完了，看到这里，你应该就超过了 80% 的同学。
 
